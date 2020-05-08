@@ -1,5 +1,5 @@
 commit message format:
-"<past tense action> <feature> in <file> (if not clear); <notes>"
+"[past tense action] [feature] in [file (if not obvious)]; [notes]"
 
 Examples:
 "created GET routes in api/prdoucts"
